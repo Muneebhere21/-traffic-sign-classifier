@@ -3,7 +3,7 @@ from PIL import Image
 import numpy as np
 
 # Load the trained model
-model = load_model("traffic_ai_v2.h5")
+model = load_model("Trained_Model_V3.h5")
 
 def predict_sign(image_path):
     # Open and preprocess the image
